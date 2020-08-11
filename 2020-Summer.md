@@ -1,0 +1,3 @@
+| Date   | Presenter                       | Content                                                                                   | Materials |
+| ------- | ------------------------------- | ----------------------------------------------------------------------------------------- | --------- |
+| 8/17/20 | Yasmine S Gillespie; Xinsong Du | Docker Usage; Doing projects with the combination of local machine, Github and HiPerGator |           |
