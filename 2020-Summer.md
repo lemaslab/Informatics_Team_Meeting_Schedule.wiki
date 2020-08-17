@@ -2,6 +2,3 @@
 | ------- | ------------------------------- | ----------------------------------------------------------------------------------------- | --------- |
 | 8/17/20 | Yasmine S Gillespie; Xinsong Du | Docker Usage; Doing projects with the combination of local machine, Github and HiPerGator |[Yasmine's Slides](https://github.com/lemaslab/Informatics_Team_Meeting_Schedule/blob/master/presentation/Docker_Yasmine.pptx); [Xinsong's Slides](https://github.com/lemaslab/Informatics_Team_Meeting_Schedule/blob/master/presentation/Github_Usage.pptx)           |
 | 8/24/20 | Luran Manfio                    | Shiny                                                                                     |           |
-| 8/31/20 | Hailey Ballard                  | Support Vector Machine for Metabolomics Data                                              |           |
-| 9/7/20  | Labor Day                       |                                                                                           |           |
-| 9/14/20 | Nisha Chachad                   | How to document a scientific software                                                     |           |
